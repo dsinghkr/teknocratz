@@ -8,7 +8,7 @@
 (function () {
   const SPLASH_ID = "site-splash";
   const FADE_MS = 1600;         // must match CSS transition
-  const VISIBLE_MS = 5500;      // how long before we start fade
+  const VISIBLE_MS = 9500;      // how long before we start fade
   const FIREWORK_INTERVAL = 650; // ms between bursts
 
   // Ensure script runs after DOM ready

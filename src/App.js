@@ -32,8 +32,8 @@ function App() {
     <div className="app-shell">
       <header className="site-header">
         <div className="container header-inner">
-          <a className="brand" href="#top" aria-label="Tecknocratz home">
-            <img src={logo} alt="Tecknocratz" />
+          <a className="brand" href="#top" aria-label="Teknocratz home">
+            <img src={logo} alt="Teknocratz" />
           </a>
           <button className="menu-button" aria-label="Toggle menu" onClick={() => setMenuOpen(!menuOpen)}>
             <span /><span />
@@ -175,12 +175,12 @@ function App() {
 
       <footer>
         <div className="container footer-main">
-          <div className="footer-brand"><img src={logo} alt="Tecknocratz" /><p>Rapid software delivery.<br />Reliable technical expertise.</p></div>
+          <div className="footer-brand"><img src={logo} alt="Teknocratz" /><p>Rapid software delivery.<br />Reliable technical expertise.</p></div>
           <div><strong>Build</strong><a href="#delivery">Rapid delivery</a><a href="#services">Web applications</a><a href="#services">Mobile apps</a></div>
           <div><strong>Operate</strong><a href="#services">Cloud & DevOps</a><a href="#services">FinOps</a><a href="#services">Security</a></div>
           <div><strong>Grow</strong><a href="#staffing">Technical staffing</a><a href="#contact">Start a project</a><a href="mailto:crm@teknocratz.com">Contact</a></div>
         </div>
-        <div className="container footer-bottom"><span>© {new Date().getFullYear()} Tecknocratz. Built for what’s next.</span><a href="#top">Back to top ↑</a></div>
+        <div className="container footer-bottom"><span>© {new Date().getFullYear()} Teknocratz. Built for what’s next.</span><a href="#top">Back to top ↑</a></div>
       </footer>
     </div>
   );

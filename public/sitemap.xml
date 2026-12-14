@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://teknocratz.com/</loc><priority>1.0</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://teknocratz.com/services</loc><priority>0.95</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://teknocratz.com/services/web-platforms</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/services/mobile-apps</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/services/cloud-devops</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/services/finops</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/services/security</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/services/technical-staffing</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/rapid-delivery</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/staffing</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/clients</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/articles</loc><priority>0.85</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://teknocratz.com/articles/discovery-to-poc-in-one-week</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/articles/practical-aws-finops-cut-spend-38-percent</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/articles/zero-downtime-cicd-for-growing-teams</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/articles/secure-by-design-cloud-posture-checklist</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/articles/high-performance-mobile-webgl-and-pwa</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/articles/embedded-technical-pods-vs-traditional-hiring</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/whitepapers</loc><priority>0.85</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/whitepapers/discovery-poc-delivery-playbook</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/whitepapers/enterprise-aws-finops-governance-framework</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/whitepapers/secure-by-design-cloud-architecture</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/whitepapers/scaling-velocity-with-embedded-technical-pods</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/about</loc><priority>0.75</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/contact</loc><priority>0.85</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/sitemap</loc><priority>0.7</priority><changefreq>weekly</changefreq></url>
+</urlset>

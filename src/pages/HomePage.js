@@ -80,7 +80,7 @@ export function HomePage({ navigate }) {
           <div className="hero-ed-copy">
             <div className="eyebrow">
               <span className="pulse-dot" />
-              1-Week Discovery &amp; PoC · Continuous Support
+              Built fast. Backed by support.
             </div>
             <h1>
               Engineering your
@@ -88,7 +88,7 @@ export function HomePage({ navigate }) {
               <span>Digital Future.</span>
             </h1>
             <p className="hero-ed-sub">
-              Web, mobile, cloud, FinOps &amp; vetted pods — validated in a week, supported continuously.
+              Software, cloud and engineering teams. Delivered fast and supported after launch.
             </p>
             <div className="hero-actions">
               <a

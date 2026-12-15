@@ -54,7 +54,7 @@ export function Footer({ navigate, theme, onOpenCookiePrefs }) {
               className="footer-logo-img"
             />
           </a>
-          <p>Rapid software delivery · Cloud, FinOps, Security &amp; Pods.</p>
+          <p>Built fast. Backed by support.</p>
           <a className="footer-email" href={`mailto:${BRAND.email}`}>
             {BRAND.email}
           </a>

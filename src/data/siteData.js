@@ -6,8 +6,8 @@ export const BRAND = {
   email: 'crm@teknocratz.com',
   address: 'C168, C Block, Sigma-2, Greater Noida, Uttar Pradesh - 201308, India',
   gstin: '09DRWPS2236E1Z9',
-  tagline: 'Build it. Run it. Scale it.',
-  subTagline: '1-week Discovery & PoC, production web and mobile engineering, Cloud, DevOps, FinOps, Security & continuous support.',
+  tagline: 'Built fast. Backed by support.',
+  subTagline: 'Software, cloud and engineering teams. Delivered fast and supported after launch.',
 };
 
 export const DELIVERY_STEPS = [

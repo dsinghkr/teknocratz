@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import logoLight from '../assets/logo-light.jpg';
-import logoDark from '../assets/logo-dark.jpg';
+import markLight from '../assets/mark-light.png';
+import markDark from '../assets/mark-dark.png';
 import { BRAND, SERVICES } from '../data/siteData';
 
 export function Footer({ navigate, theme, onOpenCookiePrefs }) {
@@ -47,12 +47,13 @@ export function Footer({ navigate, theme, onOpenCookiePrefs }) {
     <footer className="site-footer">
       <div className="container footer-grid">
         <div className="footer-brand">
-          <a href="/" onClick={(e) => go(e, '/')} aria-label="Teknocratz Home">
+          <a href="/" className="footer-brand-lockup" onClick={(e) => go(e, '/')} aria-label="Teknocratz Home">
             <img
-              src={theme === 'dark' ? logoDark : logoLight}
+              src={theme === 'dark' ? markDark : markLight}
               alt="Teknocratz"
               className="footer-logo-img"
             />
+            <span className="footer-wordmark">teknocratz</span>
           </a>
           <p>Built fast. Backed by support.</p>
           <a className="footer-email" href={`mailto:${BRAND.email}`}>

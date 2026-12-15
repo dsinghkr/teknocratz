@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
-import logoLight from '../assets/logo-light.jpg';
-import logoDark from '../assets/logo-dark.jpg';
+import markLight from '../assets/mark-light.png';
+import markDark from '../assets/mark-dark.png';
 import { ARTICLES, BRAND, CASE_STUDIES, SERVICES, WHITEPAPERS } from '../data/siteData';
 
 export function Navbar({ currentPath, navigate, theme, onToggleTheme }) {
@@ -81,7 +81,7 @@ export function Navbar({ currentPath, navigate, theme, onToggleTheme }) {
           aria-label="Teknocratz Home"
         >
           <img
-            src={theme === 'dark' ? logoDark : logoLight}
+            src={theme === 'dark' ? markDark : markLight}
             alt="Teknocratz"
             className="brand-logo-img"
           />

@@ -139,19 +139,18 @@ textarea {
 }
 
 .brand-logo-img {
-  height: 58px;
-  width: 58px;
+  height: 54px;
+  width: 54px;
   display: block;
   border-radius: 12px;
-  object-fit: cover;
-  object-position: center 22%;
+  object-fit: contain;
 }
 
 .brand-wordmark {
   font-family: 'Plus Jakarta Sans', 'DM Sans', sans-serif;
-  font-size: 24px;
+  font-size: 26px;
   font-weight: 800;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.035em;
   color: var(--text-main);
 }
 
@@ -1775,12 +1774,27 @@ textarea {
   border-bottom: 1px solid var(--border-subtle);
 }
 
-.footer-logo-img {
-  height: 76px;
-  width: auto;
-  border-radius: 12px;
+.footer-brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
   margin-bottom: 12px;
+}
+
+.footer-logo-img {
+  height: 56px;
+  width: 56px;
+  border-radius: 12px;
   display: block;
+  object-fit: contain;
+}
+
+.footer-wordmark {
+  font-family: 'Plus Jakarta Sans', 'DM Sans', sans-serif;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  color: var(--text-main);
 }
 
 .footer-brand p {

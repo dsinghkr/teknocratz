@@ -25,5 +25,6 @@
   <url><loc>https://teknocratz.com/whitepapers/scaling-velocity-with-embedded-technical-pods</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://teknocratz.com/about</loc><priority>0.75</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://teknocratz.com/contact</loc><priority>0.85</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://teknocratz.com/privacy-policy</loc><priority>0.65</priority><changefreq>yearly</changefreq></url>
   <url><loc>https://teknocratz.com/sitemap</loc><priority>0.7</priority><changefreq>weekly</changefreq></url>
 </urlset>

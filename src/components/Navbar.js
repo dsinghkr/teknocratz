@@ -85,6 +85,7 @@ export function Navbar({ currentPath, navigate, theme, onToggleTheme }) {
             alt="Teknocratz"
             className="brand-logo-img"
           />
+          <span className="brand-wordmark">teknocratz</span>
         </a>
 
         {/* Desktop Elaborate Mega-Menu Navigation */}

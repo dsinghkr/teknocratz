@@ -3,7 +3,7 @@ import { ARTICLES, CASE_STUDIES, CLIENT_LOGOS, WHITEPAPERS } from '../data/siteD
 
 export function ClientsPage({ navigate }) {
   const [industry, setIndustry] = useState('All');
-  const industries = ['All', 'HealthTech', 'FinTech', 'Cloud & FinOps', 'Mobility'];
+  const industries = ['All', 'HealthTech', 'FinTech', 'Cloud & FinOps', 'Cloud Security', 'AIOps & Infra'];
 
   const go = (e, path) => {
     e.preventDefault();

@@ -126,6 +126,16 @@ export function ContactPage({ navigate }) {
                   <strong>{BRAND.email}</strong>
                 </div>
               </a>
+              <div className="office-meta">
+                <div>
+                  <small>Office</small>
+                  <strong>{BRAND.address}</strong>
+                </div>
+                <div>
+                  <small>GSTIN</small>
+                  <code>{BRAND.gstin}</code>
+                </div>
+              </div>
               <ul className="mini-checklist" style={{ marginTop: 18 }}>
                 <li>✓ Same-day response from a senior architect</li>
                 <li>✓ 1-week Discovery &amp; PoC proposals</li>
@@ -181,7 +191,15 @@ export function ContactPage({ navigate }) {
               </div>
             )}
             <small className="form-note">
-              No lengthy sales process. Just a useful first engineering conversation.
+              No lengthy sales process. By submitting, you acknowledge our{' '}
+              <a
+                href="/privacy-policy"
+                className="inline-link"
+                onClick={(e) => go(e, '/privacy-policy')}
+              >
+                Privacy &amp; Cookie Policy
+              </a>
+              .
             </small>
           </form>
         </div>
@@ -247,6 +265,99 @@ export function SitemapPage({ navigate }) {
               </ul>
             </div>
           ))}
+        </div>
+      </section>
+    </div>
+  );
+}
+
+export function PrivacyPolicyPage({ navigate, onOpenCookiePrefs }) {
+  const go = (e, path) => {
+    e.preventDefault();
+    navigate(path);
+  };
+
+  return (
+    <div className="page-inner">
+      <section className="page-hero">
+        <div className="container container-narrow">
+          <div className="breadcrumb">
+            <a href="/" onClick={(e) => go(e, '/')}>Home</a>
+            <span>/</span>
+            <span>Privacy &amp; Cookie Policy</span>
+          </div>
+          <span className="kicker">GDPR &amp; Data Protection</span>
+          <h1>Privacy &amp; Cookie Policy</h1>
+          <p className="page-lead">
+            Last updated: December 2026 · Controller: Teknocratz ({BRAND.email})
+          </p>
+          <div className="hero-actions">
+            <button
+              type="button"
+              className="button button-primary button-sm"
+              onClick={onOpenCookiePrefs}
+            >
+              Manage Cookie Preferences
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section className="section-pad">
+        <div className="container container-narrow reader-body">
+          <section className="reader-section">
+            <h2>1. Who We Are &amp; Scope</h2>
+            <p>
+              Teknocratz operates <strong>{BRAND.domain}</strong>. For inquiries submitted through
+              our website, Teknocratz acts as the <strong>Data Controller</strong> under EU/UK GDPR.
+              When engineering or operating cloud systems on behalf of enterprise clients, Teknocratz
+              acts as a <strong>Data Processor</strong> governed by a written Data Processing
+              Agreement (DPA) and Standard Contractual Clauses (SCCs).
+            </p>
+          </section>
+
+          <section className="reader-section">
+            <h2>2. Data We Collect &amp; Legal Basis</h2>
+            <p>
+              <strong>Project &amp; Contact Inquiries:</strong> Name, work email, organization, and
+              project brief details you voluntarily send to <strong>{BRAND.email}</strong> (Legal
+              basis: Legitimate Interest / Steps prior to entering a contract, Art. 6(1)(b) &amp;
+              6(1)(f)). We do not sell personal data or collect sensitive special-category data on
+              this website.
+            </p>
+          </section>
+
+          <section className="reader-section">
+            <h2>3. Cookies &amp; Local Storage</h2>
+            <p>
+              <strong>Strictly Necessary Storage:</strong> We store your Light/Dark theme selection
+              (<code>teknocratz_theme</code>) and cookie consent choice (
+              <code>teknocratz_cookie_consent_v1</code>) locally in your browser. Optional analytics
+              or marketing scripts remain disabled unless you explicitly click{' '}
+              <strong>Accept All</strong> or enable them in Cookie Preferences.
+            </p>
+          </section>
+
+          <section className="reader-section">
+            <h2>4. Sub-Processors, Security &amp; Retention</h2>
+            <p>
+              Our website is served over TLS 1.3 via Netlify Edge, with source and enterprise
+              infrastructure governed by least-privilege IAM, encryption in transit and at rest, and
+              documented access controls. Inquiry records are retained only as long as needed to
+              respond or fulfill active engagements (and purged within 24 months of inactivity).
+            </p>
+          </section>
+
+          <section className="reader-section">
+            <h2>5. Your GDPR Data Subject Rights</h2>
+            <p>
+              You have the right to request <strong>access</strong>, <strong>rectification</strong>,{' '}
+              <strong>erasure</strong> (“Right to be Forgotten”), <strong>restriction</strong>,{' '}
+              <strong>data portability</strong>, or to <strong>withdraw consent</strong> at any time.
+              Email <strong>{BRAND.email}</strong> with the subject <em>“Privacy / DSAR Request”</em>{' '}
+              and we will respond within 30 calendar days.
+            </p>
+          </section>
         </div>
       </section>
     </div>

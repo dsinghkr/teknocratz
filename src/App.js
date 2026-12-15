@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useState } from 'react';
 import './App.css';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
+import { CookieConsent } from './components/CookieConsent';
 import { HomePage } from './pages/HomePage';
 import {
   RapidDeliveryPage,
@@ -16,7 +17,7 @@ import {
   WhitepaperDetailPage,
   WhitepapersPage,
 } from './pages/ClientsAndInsightsPages';
-import { AboutPage, ContactPage, SitemapPage } from './pages/CompanyPages';
+import { AboutPage, ContactPage, PrivacyPolicyPage, SitemapPage } from './pages/CompanyPages';
 import { ARTICLES, SERVICES, WHITEPAPERS } from './data/siteData';
 
 function normalizePath(pathname) {
@@ -100,6 +101,12 @@ function getPageMeta(path) {
       desc: 'Submit your project brief or email crm@teknocratz.com to talk directly with a principal architect.',
     };
   }
+  if (path === '/privacy-policy') {
+    return {
+      title: 'Privacy & Cookie Policy (GDPR) | Teknocratz',
+      desc: 'Teknocratz GDPR privacy notice, cookie preferences, sub-processors, and Data Subject Rights.',
+    };
+  }
   if (path === '/sitemap') {
     return {
       title: 'Sitemap — All Pages | Teknocratz',
@@ -114,6 +121,7 @@ function getPageMeta(path) {
 
 function App() {
   const [path, setPath] = useState(() => normalizePath(window.location.pathname));
+  const [cookieModalOpen, setCookieModalOpen] = useState(false);
   const [theme, setTheme] = useState(() => {
     try {
       return localStorage.getItem('teknocratz_theme') === 'dark' ? 'dark' : 'light';
@@ -175,6 +183,14 @@ function App() {
     }
     if (path === '/about') return <AboutPage navigate={navigate} />;
     if (path === '/contact') return <ContactPage navigate={navigate} />;
+    if (path === '/privacy-policy') {
+      return (
+        <PrivacyPolicyPage
+          navigate={navigate}
+          onOpenCookiePrefs={() => setCookieModalOpen(true)}
+        />
+      );
+    }
     if (path === '/sitemap') return <SitemapPage navigate={navigate} />;
     return <HomePage navigate={navigate} />;
   };
@@ -188,7 +204,16 @@ function App() {
         onToggleTheme={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
       />
       <main className="main-content">{renderPage()}</main>
-      <Footer navigate={navigate} theme={theme} />
+      <Footer
+        navigate={navigate}
+        theme={theme}
+        onOpenCookiePrefs={() => setCookieModalOpen(true)}
+      />
+      <CookieConsent
+        navigate={navigate}
+        forceOpen={cookieModalOpen}
+        onCloseModal={() => setCookieModalOpen(false)}
+      />
     </div>
   );
 }
